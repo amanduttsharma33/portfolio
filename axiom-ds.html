@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Axiom Design System — Aman Dutt Sharma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0d0d0d; --border:#232323; --text:#fff; --muted:#9c9c9c; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Inter",sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    a { color:inherit; text-decoration:none; }
+    header { position:sticky; top:0; z-index:50; background:rgba(13,13,13,.92); backdrop-filter:blur(16px); border-bottom:1px solid var(--border); padding:14px 40px; display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-weight:600; font-size:15px; }
+    nav { display:flex; gap:28px; align-items:center; font-size:14.5px; color:var(--muted); }
+    nav a:hover { color:#fff; }
+    .btn-white { background:#fff; color:#111; padding:7px 16px; border-radius:999px; font-size:13.5px; font-weight:500; }
+    .btn-white:hover { background:#E8551F; color:#fff; }
+    .toggle-bar { position:sticky; top:56px; z-index:40; background:rgba(13,13,13,.95); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); padding:12px 40px; display:flex; justify-content:center; gap:8px; }
+    .toggle-bar .toggle { background:transparent; border:1px solid #333; color:#9c9c9c; padding:8px 20px; border-radius:999px; font-size:14px; }
+    .toggle-bar .toggle.active { background:#fff; color:#111; border-color:#fff; }
+    .meta-row { max-width:1120px; margin:0 auto; padding:24px 40px; display:flex; justify-content:space-between; align-items:center; font-size:13.5px; color:var(--muted); }
+    .project-image { max-width:1120px; margin:0 auto 48px; padding:0 40px; }
+    .project-image img { width:100%; height:auto; border-radius:20px; border:1px solid var(--border); display:block; }
+    .back-link { text-align:center; margin:32px; }
+    .back-link a { color:#9c9c9c; }
+    .back-link a:hover { color:#fff; }
+    footer { border-top:1px solid #2a2a2a; padding:28px 40px; display:flex; justify-content:space-between; color:#666; font-size:13px; max-width:1120px; margin:48px auto 0; }
+    @media (max-width:700px) { header,.toggle-bar,.meta-row,.project-image,footer { padding-left:16px; padding-right:16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Aman Dutt Sharma</a>
+    <nav>
+      <a href="Aman-Dutt-Sharma-Resume.pdf" target="_blank">Resume</a>
+      <a href="index.html#contact" class="btn-white">Let's talk</a>
+    </nav>
+  </header>
+  <div class="toggle-bar">
+    <a href="axiom.html" class="toggle">Case study</a>
+    <a href="axiom-ds.html" class="toggle active">Design system</a>
+  </div>
+  <div class="meta-row">
+    <a href="index.html">← Home</a>
+    <div>AXIOM DESIGN SYSTEM</div>
+  </div>
+  <div class="project-image">
+    <img src="images/axiom-ds.png" alt="Axiom Design System">
+  </div>
+  <div class="back-link"><a href="axiom.html">← Back to Case Study</a></div>
+  <footer>
+    <div>© 2026 Aman Dutt Sharma</div>
+    <div>Email · LinkedIn · Behance</div>
+  </footer>
+</body>
+</html>
