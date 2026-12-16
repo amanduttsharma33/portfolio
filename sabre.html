@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sabre — Aman</title>
+  <title>Sabre — Aman Dutt Sharma</title>
   <meta name="description" content="Aman Dutt Sharma — Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
   <meta property="og:title" content="Aman Dutt Sharma — Lead UX Designer">
   <meta property="og:description" content="Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
@@ -33,18 +33,23 @@
     .next-row .role { color:var(--muted); font-size:15px; }
     footer { border-top:1px solid #2a2a2a; padding:28px 40px; display:flex; justify-content:space-between; color:#666; font-size:13px; max-width:1120px; margin:48px auto 0; }
     @media (max-width:700px) { header,.meta-row,.project-image,.next,footer { padding-left:16px; padding-right:16px; } .next-row h2 { font-size:32px; } }
+    .home-link, .next-row { cursor:pointer; }
+    .nav-arrow { display:inline-block; transition:transform 0.2s ease-out; }
+    .home-link:hover .nav-arrow { transform:translateX(-6px); }
+    .next-row:hover .nav-arrow { transform:translateX(6px); }
+    .next-row:hover .role { color:#fff; }
   </style>
 </head>
 <body>
   <header>
-    <a href="index.html" class="logo">Aman Dutt Sharma</a>
+    <a href="/" class="logo">Aman Dutt Sharma</a>
     <nav>
       <a href="Aman-Dutt-Sharma-Resume.pdf" target="_blank">Resume</a>
-      <a href="index.html#contact" class="btn-white">Let's talk</a>
+      <a href="/#contact" class="btn-white">Let's talk</a>
     </nav>
   </header>
   <div class="meta-row">
-    <a href="index.html">← Home</a>
+    <a class="home-link" href="/"><span class="nav-arrow" aria-hidden="true">←</span> Home</a>
     <div>SABRE · LEAD UX DESIGNER · TRAVEL TECH</div>
   </div>
   
@@ -53,13 +58,13 @@
   </div>
   <section class="next">
     <div class="label">Next project</div>
-    <div class="next-row">
-      <a href="axiom.html"><h2>Axiom →</h2></a>
+    <a class="next-row" href="axiom.html">
+      <h2>Axiom <span class="nav-arrow" aria-hidden="true">→</span></h2>
       <div class="role">Sole designer · Goal tracking</div>
-    </div>
+    </a>
   </section>
   <footer>
-    <div><img src="portrait.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
+    <div><img src="portrait-64.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
   </footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Axiom — Aman</title>
+  <title>Axiom — Aman Dutt Sharma</title>
   <meta name="description" content="Aman Dutt Sharma — Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
   <meta property="og:title" content="Aman Dutt Sharma — Lead UX Designer">
   <meta property="og:description" content="Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
@@ -33,6 +33,9 @@
     .ds-bridge h2 { font-size:14px; font-weight:400; color:#333; margin-bottom:24px; }
     .ds-bridge a { display:inline-block; background:#7c5cbf; color:#fff; padding:12px 28px; border-radius:999px; font-size:13px; font-weight:400; }
     .ds-bridge a:hover { background:#6b4cae; }
+    .back-link { text-align:center; margin:32px; }
+    .back-link a { color:#666; }
+    .back-link a:hover { color:#111; }
     .next { max-width:1120px; margin:48px auto; padding:0 40px; }
     .next .label { font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#333; margin-bottom:8px; }
     .next-row { display:flex; justify-content:space-between; align-items:baseline; padding:16px 0; border-top:1px solid #ddd; }
@@ -40,14 +43,19 @@
     .next-row .role { color:#333; font-size:15px; }
     footer { border-top:1px solid #ddd; padding:28px 40px; display:flex; justify-content:space-between; color:#666; font-size:13px; max-width:1120px; margin:48px auto 0; }
     @media (max-width:700px) { header,.toggle-bar,.meta-row,.content-wrap,.next,footer { padding-left:16px; padding-right:16px; } .next-row h2 { font-size:32px; } }
+    .home-link, .next-row { cursor:pointer; }
+    .home-link:hover, .next-row:hover h2, .next-row:hover .role { color:#fff; }
+    .nav-arrow { display:inline-block; transition:transform 0.2s ease-out; }
+    .home-link:hover .nav-arrow { transform:translateX(-6px); }
+    .next-row:hover .nav-arrow { transform:translateX(6px); }
   </style>
 </head>
 <body>
   <header>
-    <a href="index.html" class="logo">Aman Dutt Sharma</a>
+    <a href="/" class="logo">Aman Dutt Sharma</a>
     <nav>
       <a href="Aman-Dutt-Sharma-Resume.pdf" target="_blank">Resume</a>
-      <a href="index.html#contact" class="btn-white">Let's talk</a>
+      <a href="/#contact" class="btn-white">Let's talk</a>
     </nav>
   </header>
   <div class="toggle-bar">
@@ -55,7 +63,7 @@
     <a href="axiom-ds.html" class="toggle">Design system</a>
   </div>
   <div class="meta-row">
-    <a href="index.html">← Home</a>
+    <a class="home-link" href="/"><span class="nav-arrow" aria-hidden="true">←</span> Home</a>
     <div>AXIOM · SOLE DESIGNER · GOAL TRACKING</div>
   </div>
   <div class="content-wrap">
@@ -67,15 +75,16 @@
     </div>
     <div class="project-image"><img src="axiom-2.png" alt="Axiom case study part 2"></div>
   </div>
+  <div class="back-link"><a href="axiom-ds.html">View Design System →</a></div>
   <section class="next">
     <div class="label">Next project</div>
-    <div class="next-row">
-      <a href="kotak.html"><h2>Kotak Securities →</h2></a>
+    <a class="next-row" href="kotak.html">
+      <h2>Kotak Securities <span class="nav-arrow" aria-hidden="true">→</span></h2>
       <div class="role">Sr UX Designer · Fintech</div>
-    </div>
+    </a>
   </section>
   <footer>
-    <div><img src="portrait.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
+    <div><img src="portrait-64.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
   </footer>
 </body>
 </html>
