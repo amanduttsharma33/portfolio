@@ -15,6 +15,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aman Dutt Sharma — Lead UX Designer</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/portrait-64.png">
   <meta name="description" content="Aman Dutt Sharma — Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
   <meta property="og:title" content="Aman Dutt Sharma — Lead UX Designer">
   <meta property="og:description" content="Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
@@ -407,11 +408,27 @@
         grid-template-columns: 1fr !important;
       }
     }
-</style>
+    .logo { display:inline-flex; align-items:center; letter-spacing:-.01em; }
+    .logo img { width:auto; flex:none; }
+    @media (max-width:420px) {
+      header { padding-inline:14px; }
+      nav { gap:12px; }
+      .logo { font-size:14px; }
+      header .btn-white { padding-inline:12px; white-space:nowrap; }
+    }
+    @media (max-width:355px) {
+      header { padding-inline:8px; }
+      nav { gap:8px; font-size:13px; }
+      .logo { font-size:13px; }
+      header .btn-white { padding-inline:9px; font-size:12px; }
+    }
+    a.link-linkedin, a.link-whatsapp { text-decoration:none; }
+    a.link-linkedin:hover, a.link-whatsapp:hover { text-decoration:underline; }
+  </style>
 </head>
 <body>
   <header>
-    <a href="/" class="logo"><img src="portrait-64.png" alt="" style="height:1.1em; vertical-align:middle; margin-right:6px;">Aman Dutt Sharma</a>
+    <a href="/" class="logo"><img src="portrait-64.png" alt="" style="height:18.15px; vertical-align:middle; margin-right:6px;">Aman Dutt Sharma</a>
     <nav>
       <a href="Aman-Dutt-Sharma-Resume.pdf" target="_blank">Resume</a>
       <a href="#contact" class="btn-white" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'}); return false;">Let's talk</a>
@@ -541,11 +558,11 @@
     </div>
     <div class="contact-row">
       <div class="label">LinkedIn</div>
-      <a href="https://www.linkedin.com/in/aman-sharma-334a9863/" target="_blank" rel="noopener noreferrer" style="margin-left:auto; color:inherit; text-decoration:underline; cursor:pointer;" class="link-linkedin">LinkedIn ↗</a>
+      <a href="https://www.linkedin.com/in/aman-sharma-334a9863/" target="_blank" rel="noopener noreferrer" style="margin-left:auto; color:inherit; cursor:pointer;" class="link-linkedin">LinkedIn ↗</a>
     </div>
     <div class="contact-row">
       <div class="label">WhatsApp</div>
-      <a href="https://wa.me/917678271642?text=Hi%20Aman%2C%20I%20came%20across%20your%20portfolio" target="_blank" rel="noopener noreferrer" style="margin-left:auto; color:inherit; text-decoration:underline; cursor:pointer;" class="link-whatsapp">+91 76782 71642</a>
+      <a href="https://wa.me/917678271642?text=Hi%20Aman%2C%20I%20came%20across%20your%20portfolio" target="_blank" rel="noopener noreferrer" style="margin-left:auto; color:inherit; cursor:pointer;" class="link-whatsapp">+91 76782 71642</a>
     </div>
 
 
@@ -555,7 +572,7 @@
     </section>
 
   <footer>
-    <div><img src="portrait-64.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
+    <div><img src="portrait-64.png" alt="" style="height:22px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
   </footer>
 
   <script>

@@ -10,6 +10,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quikr — Aman Dutt Sharma</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/portrait-64.png">
   <meta name="description" content="Aman Dutt Sharma — Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
   <meta property="og:title" content="Aman Dutt Sharma — Lead UX Designer">
   <meta property="og:description" content="Lead UX Designer with 8+ years in fintech, travel tech, HR tech and startups. Sole designer on 4 products.">
@@ -37,18 +38,43 @@
     .next-row { display:flex; justify-content:space-between; align-items:baseline; padding:16px 0; border-top:1px solid var(--border); }
     .next-row h2 { font-size:42px; font-weight:700; letter-spacing:-.03em; }
     .next-row .role { color:var(--muted); font-size:15px; }
-    footer { border-top:1px solid #2a2a2a; padding:28px 40px; display:flex; justify-content:space-between; color:#666; font-size:13px; max-width:1120px; margin:48px auto 0; }
+    footer { border-top:1px solid #2a2a2a; padding:28px 40px; display:flex; justify-content:space-between; color:#666; font-size:13px; width:100%; margin:48px 0 0; }
     @media (max-width:700px) { header,.meta-row,.project-image,.next,footer { padding-left:16px; padding-right:16px; } .next-row h2 { font-size:32px; } }
     .home-link, .next-row { cursor:pointer; }
     .nav-arrow { display:inline-block; transition:transform 0.2s ease-out; }
     .home-link:hover .nav-arrow { transform:translateX(-6px); }
     .next-row:hover .nav-arrow { transform:translateX(6px); }
     .next-row:hover .role { color:#fff; }
+    .logo { display:inline-flex; align-items:center; letter-spacing:-.01em; }
+    .logo img { width:auto; flex:none; }
+    @media (max-width:420px) {
+      header { padding-inline:14px; }
+      nav { gap:12px; }
+      .logo { font-size:14px; }
+      header .btn-white { padding-inline:12px; white-space:nowrap; }
+    }
+    @media (max-width:355px) {
+      header { padding-inline:8px; }
+      nav { gap:8px; font-size:13px; }
+      .logo { font-size:13px; }
+      header .btn-white { padding-inline:9px; font-size:12px; }
+    }
+    @media (min-width:421px) and (max-width:900px) { header, footer { padding-inline:20px; } }
+    @media (max-width:420px) { footer { padding-inline:14px; } }
+    @media (max-width:355px) { footer { padding-inline:8px; } }
+    .next-row { gap:14px; }
+    .next-row h2 { text-align:right; }
+    .next-row .role { text-align:left; }
+    @media (max-width:700px) {
+      .next-row { align-items:center; gap:10px; }
+      .next-row h2 { font-size:clamp(21px,6.7vw,32px); }
+      .next-row .role { font-size:13px; max-width:43%; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <a href="/" class="logo">Aman Dutt Sharma</a>
+    <a href="/" class="logo"><img src="portrait-64.png" alt="" style="height:18.15px; vertical-align:middle; margin-right:6px;">Aman Dutt Sharma</a>
     <nav>
       <a href="Aman-Dutt-Sharma-Resume.pdf" target="_blank">Resume</a>
       <a href="/#contact" class="btn-white">Let's talk</a>
@@ -65,12 +91,12 @@
   <section class="next">
     <div class="label">Next project</div>
     <a class="next-row" href="mesh.html">
-      <h2>Mesh <span class="nav-arrow" aria-hidden="true">→</span></h2>
       <div class="role">Only designer · HR tech</div>
+      <h2>Mesh&nbsp;<span class="nav-arrow" aria-hidden="true">→</span></h2>
     </a>
   </section>
   <footer>
-    <div><img src="portrait-64.png" alt="" style="height:20px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
+    <div><img src="portrait-64.png" alt="" style="height:22px; vertical-align:middle; margin-right:6px;">© 2026 amanduttsharma.com</div>
   </footer>
 </body>
 </html>
