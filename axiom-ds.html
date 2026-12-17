@@ -61,6 +61,13 @@
     @media (min-width:421px) and (max-width:900px) { header, footer { padding-inline:20px; } }
     @media (max-width:420px) { footer { padding-inline:14px; } }
     @media (max-width:355px) { footer { padding-inline:8px; } }
+    @media (width < 768px) {
+      .meta-row { flex-direction:column; align-items:flex-start; text-align:left; gap:10px; }
+      .home-link { white-space:nowrap; }
+      .next-row { flex-direction:column; align-items:flex-start; gap:4px; }
+      .next-row h2 { order:-1; text-align:left; }
+      .next-row .role, .next-row:hover .role { max-width:none; color:#9c9c9c; }
+    }
   </style>
 </head>
 <body>

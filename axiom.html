@@ -80,6 +80,14 @@
       .next-row h2 { font-size:clamp(21px,6.7vw,32px); }
       .next-row .role { font-size:13px; max-width:43%; }
     }
+    @media (width < 768px) {
+      .meta-row { flex-direction:column; align-items:flex-start; text-align:left; gap:10px; }
+      .home-link { white-space:nowrap; }
+      .next-row { flex-direction:column; align-items:flex-start; gap:4px; }
+      .next-row h2 { order:-1; text-align:left; }
+      .next-row .role, .next-row:hover .role { max-width:none; color:#626672; }
+      .home-link:hover, .next-row:hover h2 { color:#333; }
+    }
   </style>
 </head>
 <body>

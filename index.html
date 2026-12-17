@@ -424,6 +424,16 @@
     }
     a.link-linkedin, a.link-whatsapp { text-decoration:none; }
     a.link-linkedin:hover, a.link-whatsapp:hover { text-decoration:underline; }
+    @media (width < 768px) {
+      .email-row .action { display:none; }
+      .email-row { gap:8px; }
+      .email-row .label { width:auto; }
+      .email-row .value { font-size:clamp(14px, 4.1vw, 16px); user-select:all; }
+    }
+    @media (max-width:359px) {
+      .email-row { flex-direction:column; align-items:flex-start; }
+      .email-row > div:last-child { margin-left:0 !important; max-width:100%; overflow-wrap:anywhere; }
+    }
   </style>
 </head>
 <body>
@@ -537,7 +547,7 @@
         <img loading="lazy" src="preview-6.png" alt="Quikr" style="width:56px; height:56px; object-fit:contain; border-radius:8px; background:#222; flex-shrink:0;">
         <strong>Quikr</strong>
       </div>
-      <span class="year live" style="color:#fff;">Designed in 2014 · still live today →</span>
+      <span class="year live" style="color:#fff;">Designed in 2015 · still live today →</span>
     </div>
     </section>
 
@@ -549,7 +559,7 @@
     
     
     
-    <div class="contact-row">
+    <div class="contact-row email-row">
       <div class="label">Email</div>
       <div style="display:flex; align-items:center; gap:24px; margin-left:auto;">
         <div class="value">amanduttsharma33@gmail.com</div>
