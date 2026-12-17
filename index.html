@@ -332,7 +332,7 @@
     }
 
     @media (max-width: 900px) {
-      header, .hero, .filters-wrap, .featured, .grid, .earlier, footer { padding-left: 20px; padding-right: 20px; }
+      header, .hero, .filters-wrap, .featured, .grid, .earlier { padding-left: 20px; padding-right: 20px; }
       .hero h1 { font-size: 42px; }
       .featured-card { grid-template-columns: 1fr; }
       .featured-card img { height: 240px; }
@@ -377,7 +377,7 @@
     .earlier-row:hover .live { text-decoration: underline; }
 
     .btn-white:hover {
-      background: #E8551F !important;
+      background: #1a1a1a !important;
       color: #fff !important;
     }
     .action:hover {
@@ -395,10 +395,11 @@
       justify-content: space-between;
       color: #666;
       font-size: 13px;
-      max-width: 1120px;
-      margin: 48px auto 0;
+      width: 100%;
+      margin: 48px 0 0;
       background: #111;
     }
+    @media (max-width: 900px) { footer { padding-inline: 20px; } }
   
     .ds-link:hover, .live:hover {
       text-decoration: underline;
@@ -421,13 +422,13 @@
     .logo { display:inline-flex; align-items:center; letter-spacing:-.01em; }
     .logo img { width:auto; flex:none; }
     @media (max-width:420px) {
-      header { padding-inline:14px; }
+      header, footer { padding-inline:14px; }
       nav { gap:12px; }
       .logo { font-size:14px; }
       header .btn-white { padding-inline:12px; white-space:nowrap; }
     }
     @media (max-width:355px) {
-      header { padding-inline:8px; }
+      header, footer { padding-inline:8px; }
       nav { gap:8px; font-size:13px; }
       .logo { font-size:13px; }
       header .btn-white { padding-inline:9px; font-size:12px; }
